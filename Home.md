@@ -1,4 +1,6 @@
-Welcome to the battleship-angular wiki!
+## If you don't care about the code, and just want to play the game, you can play it [here](http://angular-battleship.s3-website.us-east-2.amazonaws.com/) (hosted on AWS):
+
+# Welcome to the battleship-angular wiki!
 
 This project is my way of getting more familiar with the functionality of angular.  
 
@@ -11,4 +13,4 @@ Still to add:
 Known Issues:
 * last significant update appears to have caused an issue where the player's ship grid gets distorted if too many enemy shots have hit.  I plan on fixing this.
 
-If you don't care about the code, and just want to play the game, you can play it [here](http://angular-battleship.s3-website.us-east-2.amazonaws.com/)(hosted on AWS):
+
